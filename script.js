@@ -54,84 +54,38 @@ fetch("components/footer.html")
 
 console.log("MASTER WEBSITE LOADED");
 
-const modal = document.getElementById("imageModal");
+document.addEventListener("DOMContentLoaded", () => {
+    const modal = document.getElementById("imageModal");
+    const modalImage = document.getElementById("modalImage");
+    const closeModal = document.getElementById("closeModal");
 
-const modalImage = document.getElementById("modalImage");
+    document.addEventListener("click", (e) => {
+        const image = e.target.closest(".news-image, .side-image");
 
-const closeModal = document.getElementById("closeModal");
-
-
-
-
-/* =========================
-   REMEMBER SCROLL POSITION
-========================= */
-
-window.addEventListener("beforeunload", () => {
-
-    sessionStorage.setItem(
-        "masterScrollY",
-        window.scrollY
-    );
-
-    sessionStorage.setItem(
-        "masterPage",
-        document.body.dataset.page || ""
-    );
-
-});
-
-
-
-/* ALL NEWS IMAGES */
-
-const newsImages = document.querySelectorAll(".news-image, .side-image");
-
-
-
-/* OPEN MODAL */
-
-newsImages.forEach(image => {
-
-    image.addEventListener("click", () => {
-
-        modal.classList.add("active");
-
-        modalImage.src = image.src;
-
-    });
-
-});
-
-
-
-/* CLOSE BUTTON */
-
-if(closeModal){
-
-    closeModal.addEventListener("click", () => {
-
-        modal.classList.remove("active");
-
-    });
-
-}
-
-/* CLICK OUTSIDE */
-
-if(modal){
-
-    modal.addEventListener("click", (e) => {
-
-        if(e.target === modal){
-
-            modal.classList.remove("active");
-
+        if(!image || !modal || !modalImage){
+            return;
         }
 
+        modalImage.src = image.currentSrc || image.src;
+        modal.classList.add("active");
     });
 
-}
+    if(closeModal){
+        closeModal.addEventListener("click", () => {
+            modal.classList.remove("active");
+            modalImage.removeAttribute("src");
+        });
+    }
+
+    if(modal){
+        modal.addEventListener("click", (e) => {
+            if(e.target === modal){
+                modal.classList.remove("active");
+                modalImage.removeAttribute("src");
+            }
+        });
+    }
+});
 
 
 /* =========================
@@ -5916,8 +5870,10 @@ if(
 
 }
 
+     }
 
-        }
+
+
 
         document.addEventListener("click", e => {
 
@@ -5995,31 +5951,23 @@ window.addEventListener("resize", () => {
 
 
  document.querySelectorAll(".news-toggle").forEach(button => {
+    button.innerHTML = "Покажи повече ▼";
 
     button.addEventListener("click", () => {
-
         const card = button.closest(".news-card");
 
         card.classList.toggle("expanded");
 
         if(card.classList.contains("expanded")){
-
-            button.innerHTML="▲ Покажи по-малко";
-
+            button.innerHTML = "▲ Покажи по-малко";
         }else{
-
-            button.innerHTML="Покажи повече ▼";
-
+            button.innerHTML = "Покажи повече ▼";
         }
-
     });
-
 });  
         
 
 
 
-
-    
 
     

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2021 (64-Bit) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="7.7734mm" height="7.7734mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 34.55 34.55"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#1B2B48;stroke-width:1.88;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str1 {stroke:#1B2B48;stroke-width:1.57;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#1B2B48}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2339696876848">
+   <polyline class="fil0 str0" points="12.14,12.93 24.84,12.93 22.45,19.72 12.77,19.72 11.16,10.34 7.38,10.34 "/>
+   <circle class="fil1 str0" cx="13.79" cy="23.71" r="0.91"/>
+   <circle class="fil1 str0" cx="21.31" cy="23.7" r="0.92"/>
+   <rect class="fil0" width="34.55" height="34.55"/>
+  </g>
+  <line class="fil0 str1" x1="13.74" y1="22.64" x2="21.23" y2= "22.64" />
+ </g>
+</svg>
